@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-white text-gray-900">
@@ -7,24 +9,23 @@ export default function Home() {
         </h1>
 
         <p className="mt-6 text-xl text-gray-600">
-          Wovi creates posts, images, and weekly content plans for your business —
-          automatically.
+          Wovi creates posts, images, and weekly content plans for your business — automatically.
         </p>
 
-        <div className="mt-10 flex justify-center gap-4">
-          <a
+        <div className="mt-10 flex justify-center gap-4 flex-wrap">
+          <Link
             href="/pricing"
             className="rounded-lg bg-green-500 px-6 py-3 text-white font-semibold hover:bg-green-600"
           >
             Get started free
-          </a>
+          </Link>
 
-          <a
+          <Link
             href="/pricing"
-            className="rounded-lg border border-gray-300 px-6 py-3 font-semibold"
+            className="rounded-lg border border-gray-300 px-6 py-3 font-semibold hover:bg-gray-50"
           >
             View pricing
-          </a>
+          </Link>
         </div>
       </header>
 
@@ -33,8 +34,7 @@ export default function Home() {
           <div>
             <h3 className="text-xl font-semibold">Set your weekly goals</h3>
             <p className="mt-2 text-gray-600">
-              Tell Wovi what you’re promoting, events coming up, or what matters
-              this week.
+              Tell Wovi what you’re promoting, events coming up, or what matters this week.
             </p>
           </div>
 
